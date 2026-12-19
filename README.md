@@ -17,8 +17,7 @@
 
 - 📫 How to reach me **pranav.nair212@gmail.com**
 
-- 📄 Know about my experiences [[https://drive.google.com/file/d/1fgho61YZZjvgzpVpZbFYYMs6030R42cO/view?usp=drive_link](https://drive.google.com/file/d/1ER9ii6n112bNku2D1xl-pbMUrq910FsJ/view?usp=sharing)]([https://drive.google.com/file/d/1fgho61YZZjvgzpVpZbFYYMs6030R42cO/view?usp=drive_link](https://drive.google.com/file/d/1ER9ii6n112bNku2D1xl-pbMUrq910FsJ/view?usp=sharing))
-
+- 📄 Know about my experiences https://drive.google.com/file/d/1ER9ii6n112bNku2D1xl-pbMUrq910FsJ/view?usp=sharing
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
